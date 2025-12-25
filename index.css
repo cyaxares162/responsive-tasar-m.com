@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    background-color: rgb(51, 51, 51);
+    line-height: 2.7rem;
+    font-size: 2rem;
+    font-family: "BBH Bogle", sans-serif;
+    box-sizing: border-box;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+    color: #161706;
+    border: #161706 solid 2px;
+    background-color: #0f4c30;
+    border-radius: 20px;
+    padding: 0.5rem;
+    transition: all 0.4s;
+}
+
+.images-content {
+    background-color: aqua;
+    background-size: cover;
+    background-position: center;
+    height: 40rem;
+    background-image: url(images/istockphoto-1917023956-1024x1024.jpg);
+    opacity: 0.5;
+}
+
+.content {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 13.5rem;
+    color: #fff;
+    opacity: 0.8;
+}
+
+a:hover {
+    color: #0f4c30;
+    background-color: #161706;
+    border-color: #0f4c30;
+}
+
+.content p {
+    margin: 10px 10px;
+}
+
+h1 {
+    padding: 2.3rem 0;
+    line-height: 4rem;
+}
+
+header {
+    width: auto;
+    height: auto;
+}
+
+main .information {
+    background-color: #fff;
+    font-size: 2rem;
+    text-align: center;
+    padding: 0.5rem 0.9rem;
+    line-height: 2rem;
+    color: #333;
+}
+
+main {
+    padding: 1.8rem;
+}
+
+.information-img {
+    width: 100%;
+    height: 23rem;
+    background-size: cover;
+    background-position: center;
+    opacity: .8;
+}
+
+.information-header {
+    background-color: #fff;
+    font-size: 2rem;
+    text-align: center;
+    padding: 0.5rem 0.9rem;
+    line-height: 2.5rem;
+    color: #333;
+}
+
+#section-a {
+    margin-bottom: 1.2rem;
+}
+
+#img-1 {
+    background-image: url(images/istockphoto-1554203742-1024x1024.jpg);
+}
+
+#img-2 {
+    background-image: url(images/istockphoto-1271678515-1024x1024.jpg);
+}
+
+main p::first-letter {
+    font-size: 2.5rem;
+}
+
+footer div {
+    text-align: center;
+    color: rgb(196, 196, 196);
+    font-size: 1.9rem;
+    line-height: 2.7rem;
+}
+
+#footer-information {
+    background-color: #262626;
+    padding: 3.2rem 1.7rem;
+}
+
+#footer-aboutus {
+    background-color: #0D0D0D;
+    padding: 3.1rem 1.7rem;
+}
+
+#footer-contactus {
+    background-color: #595959;
+    padding: 3rem 1.7rem;
+}
+
+#footer-amcik {
+    background-color: #333;
+    padding: 3.2rem 1.7rem;
+}
+
+@media screen and (max-width:650px) {
+    html {
+        font-size: 7px;
+    }
+}
+
+@media screen and (max-width:460px) {
+    html {
+        font-size: 5px;
+    }
+}
+
+@media screen and (max-width:350px) {
+    html {
+        font-size: 4px;
+    }
+}
+
+.conteyner {
+    width: 100%;
+    height: 10rem;
+    background-color: #c4c4c4;
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+}
+
+.link {
+    text-align: center;
+}
+
+.link a {
+    margin: 0 2rem;
+    font-size: 2.2rem;
+}
+
+.link .instagram {
+    position: relative;
+     top: .4rem;
+    left: 1.4rem;
+}
+
+.link .facebook {
+    position: relative;
+     top: .4rem;
+}
+
+.link .spotify {
+    position: relative;
+      top: .4rem;
+}
+
+.link .githup {
+    position: relative;
+     top: .4rem;
+}
+.start{
+    font-size: 3.5rem;
+    position: relative;
+    top: 1.5rem;
+    left: 1.4rem;
+}
